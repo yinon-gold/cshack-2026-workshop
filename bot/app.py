@@ -113,7 +113,8 @@ async def ask_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
         )
         return
 
-    text_content = "\n".join([f"{timestamp}: {transcription}" for timestamp, transcription in sorted(conversation_history.items())])
+    text_content = "\n".join([f"{timestamp}: {transcription}" for 
+        timestamp, transcription in sorted(conversation_history.items())])
     
     instruction = " ".join(context.args) if context.args else None
     if not instruction:
@@ -121,7 +122,7 @@ async def ask_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
       
     # Call the LLM with the user input
     prompt = f"""
-You are a helpful assistant that summarizes conversations for medical first responders that some messages from a bystander.
+You are a helpful assistant that follows instructions for medical first responders that some messages from a bystander.
 
 {instruction}
 

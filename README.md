@@ -5,6 +5,8 @@ This repo holds the code for the AI&API workshop at the Technion CS Hackathon 20
 In this workshop, we will learn how to use some examples of APIs that can help you in the hackathon.
 In the technical part, we will learn how to build a simple Telegram bot that can be used as a general first response endpoint.
 
+The workshop presentation is located in [link](https://docs.google.com/presentation/d/1_EYfik3V5WSUCKtwXCB_YTKN92ZQAFiobNU0kmjfn78/edit?usp=sharing)
+
 ## Prerequisites
 - Python installed on your machine (preferably 3.13)
 - Basic knowledge of Python programming
