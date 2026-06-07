@@ -1,0 +1,19 @@
+[project]
+name = "cshack-2026-workshop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "elevenlabs>=2.51.0",
+    "exa-py>=2.13.0",
+    "firecrawl>=4.28.2",
+    "ipykernel>=7.2.0",
+    "openai>=2.41.0",
+    "python-telegram-bot>=22.7",
+    "pyyaml>=6.0.3",
+    "replicate>=1.0.7",
+    "requests>=2.34.2",
+    "telegram>=0.0.1",
+]
